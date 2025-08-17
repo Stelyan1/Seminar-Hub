@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+out/
+publish/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.crash
+*.tfvars.backup
+
+# Misc
+*.zip
+*.log
